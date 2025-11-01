@@ -1,0 +1,49 @@
+/* Base body styles with plant background for a professional, thematic look */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1920&h=1080&fit=crop&crop=center') no-repeat center center fixed;
+    background-size: cover;
+    background-attachment: fixed;
+    opacity: 0.9; /* Slight transparency for subtlety */
+}
+
+/* Specific background for the results page to vary the theme */
+.results-bg { 
+    background: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&h=1080&fit=crop&crop=center') no-repeat center center fixed;
+    background-size: cover;
+    background-attachment: fixed;
+    opacity: 0.9;
+}
+
+/* Card styles for readability and interactivity (hover effect) */
+.card { 
+    transition: transform 0.2s; /* Smooth animation on hover */
+    background-color: rgba(255, 255, 255, 0.95); /* Semi-transparent white for text readability */
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+.card:hover { 
+    transform: scale(1.02); /* Slight zoom on hover for interactivity */
+}
+
+/* Navbar branding style */
+.navbar-brand { 
+    font-weight: bold; 
+}
+
+/* Container overlay for better content separation from background */
+.container { 
+    background-color: rgba(255, 255, 255, 0.8); 
+    padding: 20px; 
+    border-radius: 10px; 
+}
+/* ... existing styles ... */
+
+.error-message {
+    background: #ffdddd;
+    color: #d8000c;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
